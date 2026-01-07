@@ -1,0 +1,9 @@
+# Runtime artifacts
+*.log
+cache/
+Moonlight Game Streaming Project/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
